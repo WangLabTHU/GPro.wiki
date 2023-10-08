@@ -9,7 +9,7 @@
 * [**WGAN**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.1.1-WGAN)
 * [**Diffusion**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.1.2-Diffusion)
 * [**cGAN and VAE**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.1.3-cGAN-and-VAE)
-___
+---
 * [**CNN K15**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.2.1-CNN-K15)
 * [**CNN Wangye**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.2.2-CNN-Wangye)
 * [**DenseNet**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.2.3-DenseNet)
