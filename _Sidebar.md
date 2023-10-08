@@ -5,3 +5,5 @@
 * [**Quick Start**](https://github.com/WangLabTHU/Gpro_2023/wiki/3.-Quick-start)
 
 ## [Functions](https://github.com/WangLabTHU/Gpro_2023/wiki/4.-Functions)
+
+* [**WGAN**](https://github.com/WangLabTHU/Gpro_2023/wiki/1.-Introduction)
