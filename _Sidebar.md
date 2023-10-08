@@ -14,3 +14,4 @@
 * [**DenseNet**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.2.3-DenseNet)
 * [**DenseLSTM**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.2.4-DenseLSTM)
 * [**AttnBiLSTM**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.2.5-AttnBiLSTM)
+* [**GRUClassifier**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.2.6-GRUClassifier)
