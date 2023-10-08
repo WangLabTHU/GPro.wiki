@@ -3,3 +3,5 @@
 * [**Introduction**](https://github.com/WangLabTHU/Gpro_2023/wiki/1.-Introduction)
 * [**Installation**](https://github.com/WangLabTHU/Gpro_2023/wiki/2.-Installation)
 * [**Quick Start**](https://github.com/WangLabTHU/Gpro_2023/wiki/3.-Quick-start)
+
+## [Functions](https://github.com/WangLabTHU/Gpro_2023/wiki)
