@@ -8,3 +8,4 @@
 
 * [**WGAN**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.1.1-WGAN)
 * [**Diffusion**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.1.2-Diffusion)
+* [**cGAN and VAE**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.1.3-cGAN-and-VAE)
