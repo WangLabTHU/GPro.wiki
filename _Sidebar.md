@@ -1,4 +1,4 @@
-## Getting Started
+## Getting Started(https://github.com/WangLabTHU/Gpro_2023/wiki)
 
 * [**Home**](https://github.com/WangLabTHU/Gpro_2023/wiki)
 * [**Introduction**](https://github.com/WangLabTHU/Gpro_2023/wiki/1.-Introduction)
