@@ -11,3 +11,4 @@
 * [**cGAN and VAE**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.1.3-cGAN-and-VAE)
 * [**CNN K15**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.2.1-CNN-K15)
 * [**CNN Wangye**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.2.2-CNN-Wangye)
+* [**DenseNet**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.2.3-DenseNet)
