@@ -31,4 +31,4 @@
 * [**SeqLogo**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.4.5-WebLogo)
 
 ## [Demos](https://github.com/WangLabTHU/Gpro_2023/wiki/5.-Demos)
-## [Session Information]()
+## [Session Information](https://github.com/WangLabTHU/Gpro_2023/wiki/6.-Session-Information)
