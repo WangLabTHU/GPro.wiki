@@ -16,6 +16,7 @@
 * [**DenseLSTM**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.2.4-DenseLSTM)
 * [**AttnBiLSTM**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.2.5-AttnBiLSTM)
 * [**GRUClassifier**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.2.6-GRUClassifier)
+* [**Evolution**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.3.6-Evolution)
 ---
 * [**Filter**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.3.1-Filter)
 * [**Genetic Algorithm**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.3.2-Genetic)
