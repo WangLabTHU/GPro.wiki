@@ -28,3 +28,4 @@
 * [**Mutagenesis**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.4.2-Mutagenesis)
 * [**Regression**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.4.3-Regression)
 * [**Saliency Map**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.4.4-Saliency)
+* [**SeqLogo**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.4.5-WebLogo)
