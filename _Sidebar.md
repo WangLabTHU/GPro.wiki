@@ -18,3 +18,4 @@
 * [**GRUClassifier**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.2.6-GRUClassifier)
 ---
 * [**Filter**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.3.1-Filter)
+* [**Genetic**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.3.2-Genetic)
