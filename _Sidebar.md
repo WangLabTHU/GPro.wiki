@@ -7,3 +7,4 @@
 ## [Functions](https://github.com/WangLabTHU/Gpro_2023/wiki/4.-Functions)
 
 * [**WGAN**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.1.1-WGAN)
+* [**Diffusion**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.1.2-Diffusion)
