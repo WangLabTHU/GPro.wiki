@@ -17,3 +17,4 @@
 * [**AttnBiLSTM**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.2.5-AttnBiLSTM)
 * [**GRUClassifier**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.2.6-GRUClassifier)
 ---
+* [**Filter**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.3.1-Filter)
