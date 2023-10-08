@@ -19,3 +19,4 @@
 ---
 * [**Filter**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.3.1-Filter)
 * [**Genetic Algorithm**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.3.2-Genetic)
+* [**Annealing Algorithm**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.3.3-Annealing)
