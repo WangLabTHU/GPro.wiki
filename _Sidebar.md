@@ -30,6 +30,8 @@
 * [**Saliency Map**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.4.4-Saliency)
 * [**SeqLogo**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.4.5-WebLogo)
 * [**BLAST-n plot**](https://github.com/WangLabTHU/GPro/wiki/4.4.6-Blast-plot)
+---
+* [**Utils**](https://github.com/WangLabTHU/GPro/wiki/4.5-Utils)
 
 ## [Demos](https://github.com/WangLabTHU/Gpro_2023/wiki/5.-Demos)
 ## [Session Information](https://github.com/WangLabTHU/Gpro_2023/wiki/6.-Session-Information)
