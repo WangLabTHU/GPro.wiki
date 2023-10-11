@@ -3,7 +3,7 @@
 
 
 # Tutorials
-**Gpro: A Package for Designing Promoter Sequences Based on Artificial Intelligence**
+**GPro: a toolbox for Generative approaches in promoter design**
 
 1. [Introduction](https://github.com/WangLabTHU/Gpro_2023/wiki/1.-Introduction)
 2. [Installation](https://github.com/WangLabTHU/Gpro_2023/wiki/2.-Installation)
