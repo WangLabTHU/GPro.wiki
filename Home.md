@@ -13,7 +13,7 @@
 6. [Session Information](https://github.com/WangLabTHU/Gpro_2023/wiki/6.-Session-Information)
 
 # Workflow
-![63](https://github.com/WangLabTHU/Gpro_2023/assets/66990292/0bff824b-c6cc-4c76-b43f-b41e91beb141)
+![66](https://github.com/WangLabTHU/GPro/assets/66990292/25e9ff52-42f0-4d28-8dc3-0e5b6be2d651)
 
 # License
 GPL-3
