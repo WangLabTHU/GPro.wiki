@@ -11,7 +11,7 @@
 4. [Functions](https://github.com/WangLabTHU/Gpro_2023/wiki/4.-Functions)  
 5. [Demos](https://github.com/WangLabTHU/Gpro_2023/wiki/5.-Demos)
 6. [Session Information](https://github.com/WangLabTHU/Gpro_2023/wiki/6.-Session-Information)
-7. [Datasets](https://github.com/WangLabTHU/GPro/wiki/7.-Datasets)
+7. [Default Datasets](https://github.com/WangLabTHU/GPro/wiki/7.-Datasets)
 
 # Workflow
 ![66](https://github.com/WangLabTHU/GPro/assets/66990292/25e9ff52-42f0-4d28-8dc3-0e5b6be2d651)
