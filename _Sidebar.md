@@ -35,4 +35,4 @@
 
 ## [Demos](https://github.com/WangLabTHU/Gpro_2023/wiki/5.-Demos)
 ## [Session Information](https://github.com/WangLabTHU/Gpro_2023/wiki/6.-Session-Information)
-## [Datasets](https://github.com/WangLabTHU/GPro/wiki/7.-Datasets)
+## [Default Datasets](https://github.com/WangLabTHU/GPro/wiki/7.-Datasets)
