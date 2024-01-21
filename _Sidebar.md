@@ -31,7 +31,7 @@
 * [**Saliency Map**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.4.4-Saliency)
 * [**SeqLogo**](https://github.com/WangLabTHU/Gpro_2023/wiki/4.4.5-WebLogo)
 * [**BLAST-n plot**](https://github.com/WangLabTHU/GPro/wiki/4.4.6-Blast-plot)
-* [**Motif Discovery**](https://github.com/WangLabTHU/GPro/wiki/4.4.7-Motif Discovery)
+* [**Motif Discovery**](https://github.com/WangLabTHU/GPro/wiki/4.4.7-Motif-discovery)
 ---
 * [**Utils**](https://github.com/WangLabTHU/GPro/wiki/4.5-Utils)
 
