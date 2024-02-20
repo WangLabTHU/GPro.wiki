@@ -19,4 +19,4 @@
 ![72](https://github.com/WangLabTHU/GPro/assets/66990292/12e0f456-1869-4bc8-a5c5-ef910e0159e7)
 
 # License
-GPL-3
+MIT
